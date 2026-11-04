@@ -73,7 +73,7 @@ const parts: Part[] = [
     name: 'ESP32-CAM',
     text: 'Streaming em direto para veres o tanque a qualquer momento.',
     spec: 'OV2640 · 2 MP · Wi-Fi',
-    card: { x: 81, y: 32 },
+    card: { x: 81, y: 30 },
     anchor: { x: 0.78, y: 0.35 },
   },
 ]
@@ -139,7 +139,7 @@ function DesktopStage({ p }: { p: number }) {
       className="relative overflow-hidden"
       style={
         {
-          '--u': 'min(1vw, 1.7778svh)',
+          '--u': 'min(0.98vw, calc((100svh - 7rem) / 56.25))',
           width: 'calc(var(--u) * 100)',
           height: 'calc(var(--u) * 56.25)',
         } as CSSProperties
@@ -228,8 +228,8 @@ function DesktopStage({ p }: { p: number }) {
         const e = reveal(p, i)
         const cx = part.card.x + CARD.w / 2
         const cy = part.card.y + CARD.h / 2
-        const dx = (TANK.left + TANK.w / 2 - cx) * (1 - e)
-        const dy = (TANK.top + TANK.h / 2 - cy) * (1 - e)
+        const dx = (TANK.left + TANK.w / 2 - cx) * (1 - e) * 0.3
+        const dy = (TANK.top + TANK.h / 2 - cy) * (1 - e) * 0.3
         return (
           <article
             key={part.name}
@@ -239,7 +239,7 @@ function DesktopStage({ p }: { p: number }) {
               top: `calc(var(--u) * ${part.card.y})`,
               width: `calc(var(--u) * ${CARD.w})`,
               opacity: e,
-              transform: `translate(calc(var(--u) * ${dx}), calc(var(--u) * ${dy})) scale(${0.45 + 0.55 * e})`,
+              transform: `translate(calc(var(--u) * ${dx}), calc(var(--u) * ${dy})) scale(${0.85 + 0.15 * e})`,
               willChange: 'transform, opacity',
             }}
           >
@@ -419,7 +419,7 @@ export function ExplodedView() {
 
       {!reduced && (
         <div ref={track} className="relative mt-16 h-[420svh]">
-          <div className="sticky top-0 flex h-svh items-center justify-center overflow-hidden">
+          <div className="sticky top-0 flex h-svh items-center justify-center overflow-hidden lg:pb-4 lg:pt-24">
             <div className="hidden lg:block">
               <DesktopStage p={p} />
             </div>
