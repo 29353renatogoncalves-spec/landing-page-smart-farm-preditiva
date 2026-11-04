@@ -37,8 +37,8 @@ const parts: Part[] = [
     name: 'ESP32',
     text: 'O cérebro: lê os sensores, decide e comanda os atuadores, mesmo sem Internet.',
     spec: 'Dual-core 240 MHz · Wi-Fi + BLE',
-    card: { x: 2, y: 2 },
-    anchor: { x: 0.2, y: 0.38 },
+    card: { x: 2, y: 6 },
+    anchor: { x: 0.222, y: 0.42 },
   },
   {
     image: '/images/hw-ph.png',
@@ -46,17 +46,8 @@ const parts: Part[] = [
     name: 'Sensor de pH',
     text: 'Mede a acidez da água de forma contínua, com calibração por software.',
     spec: 'Escala 0–14 · Saída analógica',
-    card: { x: 2, y: 20 },
-    anchor: { x: 0.36, y: 0.5 },
-  },
-  {
-    image: '/images/hw-ds18b20.png',
-    tag: 'TMP',
-    name: 'Sensor DS18B20',
-    text: 'Sonda de temperatura à prova de água, feita para ficar imersa.',
-    spec: '-55 a 125 °C · ± 0,5 °C',
-    card: { x: 2, y: 38 },
-    anchor: { x: 0.55, y: 0.62 },
+    card: { x: 2, y: 30 },
+    anchor: { x: 0.587, y: 0.61 },
   },
   {
     image: '/images/hw-servo.png',
@@ -64,8 +55,8 @@ const parts: Part[] = [
     name: 'Servo motor',
     text: 'Roda o dispensador e liberta a dose exata de ração.',
     spec: 'Controlo PWM · 0–180°',
-    card: { x: 81, y: 10 },
-    anchor: { x: 0.62, y: 0.18 },
+    card: { x: 81, y: 2 },
+    anchor: { x: 0.455, y: 0.37 },
   },
   {
     image: '/images/hw-cam.png',
@@ -73,8 +64,17 @@ const parts: Part[] = [
     name: 'ESP32-CAM',
     text: 'Streaming em direto para veres o tanque a qualquer momento.',
     spec: 'OV2640 · 2 MP · Wi-Fi',
-    card: { x: 81, y: 30 },
-    anchor: { x: 0.78, y: 0.35 },
+    card: { x: 81, y: 20 },
+    anchor: { x: 0.698, y: 0.28 },
+  },
+  {
+    image: '/images/hw-ds18b20.png',
+    tag: 'TMP',
+    name: 'Sensor DS18B20',
+    text: 'Sonda de temperatura à prova de água, feita para ficar imersa.',
+    spec: '-55 a 125 °C · ± 0,5 °C',
+    card: { x: 81, y: 38 },
+    anchor: { x: 0.83, y: 0.755 },
   },
 ]
 
@@ -160,7 +160,7 @@ function DesktopStage({ p }: { p: number }) {
       >
         <Image
           src="/images/hero-tank.png"
-          alt="Tanque de aquicultura com a sonda de pH mergulhada na água"
+          alt="Tanque de aquicultura com ESP32, dispensador com servo, ESP32-CAM, sonda de pH e sonda de temperatura instalados"
           fill
           sizes="56vw"
           className="object-cover"
@@ -313,7 +313,7 @@ function MobileStage({ p }: { p: number }) {
         <div className="absolute inset-0" style={{ transform: `scale(${zoom})` }}>
           <Image
             src="/images/hero-tank.png"
-            alt="Tanque de aquicultura com a sonda de pH mergulhada na água"
+            alt="Tanque de aquicultura com ESP32, dispensador com servo, ESP32-CAM, sonda de pH e sonda de temperatura instalados"
             fill
             sizes="100vw"
             className="object-cover"
