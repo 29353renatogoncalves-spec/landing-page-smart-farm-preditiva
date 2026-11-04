@@ -37,7 +37,7 @@ export function SectionHeading({ index, eyebrow, lines, description, id, tone = 
               className={cn(
                 'block',
                 line.serif && 'font-serif font-normal tracking-tight',
-                line.serif && (light ? 'text-[#5f7a00]' : 'text-lime'),
+                line.serif && (light ? 'text-[#0a63b8]' : 'text-lime'),
               )}
             >
               {line.text}

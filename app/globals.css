@@ -43,30 +43,30 @@
 :root {
   color-scheme: dark;
 
-  --olive: #262a1e;
-  --olive-2: #30351f;
-  --cream: #f4f4ed;
-  --lime: #d2ff00;
-  --sage: #a6ab94;
-  --ink-muted: #6b6f5e;
+  --olive: #0b1a2e;
+  --olive-2: #132640;
+  --cream: #f1f5f9;
+  --lime: #3ab4ff;
+  --sage: #93a7bf;
+  --ink-muted: #5a6b82;
 
   --background: var(--olive);
-  --foreground: #e7eadb;
+  --foreground: #e2ebf5;
   --card: rgb(255 255 255 / 0.03);
-  --card-foreground: #e7eadb;
-  --popover: #1e2118;
-  --popover-foreground: #e7eadb;
+  --card-foreground: #e2ebf5;
+  --popover: #081424;
+  --popover-foreground: #e2ebf5;
   --primary: var(--lime);
-  --primary-foreground: #1d2016;
-  --secondary: #30351f;
-  --secondary-foreground: #e7eadb;
-  --muted: #30351f;
+  --primary-foreground: #06111f;
+  --secondary: #132640;
+  --secondary-foreground: #e2ebf5;
+  --muted: #132640;
   --muted-foreground: var(--sage);
-  --accent: #30351f;
-  --accent-foreground: #e7eadb;
+  --accent: #132640;
+  --accent-foreground: #e2ebf5;
   --destructive: #ff6a3d;
-  --border: rgb(231 234 219 / 0.12);
-  --input: rgb(231 234 219 / 0.15);
+  --border: rgb(226 235 245 / 0.12);
+  --input: rgb(226 235 245 / 0.15);
   --ring: var(--lime);
   --radius: 0.5rem;
 }
@@ -84,7 +84,7 @@
   }
   ::selection {
     background: var(--lime);
-    color: #1d2016;
+    color: #06111f;
   }
 }
 
