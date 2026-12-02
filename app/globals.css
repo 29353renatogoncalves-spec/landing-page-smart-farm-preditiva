@@ -43,30 +43,30 @@
 :root {
   color-scheme: dark;
 
-  --olive: #262a1e;
-  --olive-2: #30351f;
-  --cream: #f4f4ed;
-  --lime: #d2ff00;
-  --sage: #a6ab94;
-  --ink-muted: #6b6f5e;
+  --olive: #071322;
+  --olive-2: #10233b;
+  --cream: #f1f5f9;
+  --lime: #3ab4ff;
+  --sage: #b8c9de;
+  --ink-muted: #3b4d66;
 
   --background: var(--olive);
-  --foreground: #e7eadb;
+  --foreground: #e2ebf5;
   --card: rgb(255 255 255 / 0.03);
-  --card-foreground: #e7eadb;
-  --popover: #1e2118;
-  --popover-foreground: #e7eadb;
+  --card-foreground: #e2ebf5;
+  --popover: #081424;
+  --popover-foreground: #e2ebf5;
   --primary: var(--lime);
-  --primary-foreground: #1d2016;
-  --secondary: #30351f;
-  --secondary-foreground: #e7eadb;
-  --muted: #30351f;
+  --primary-foreground: #06111f;
+  --secondary: #132640;
+  --secondary-foreground: #e2ebf5;
+  --muted: #132640;
   --muted-foreground: var(--sage);
-  --accent: #30351f;
-  --accent-foreground: #e7eadb;
+  --accent: #132640;
+  --accent-foreground: #e2ebf5;
   --destructive: #ff6a3d;
-  --border: rgb(231 234 219 / 0.12);
-  --input: rgb(231 234 219 / 0.15);
+  --border: rgb(226 235 245 / 0.12);
+  --input: rgb(226 235 245 / 0.15);
   --ring: var(--lime);
   --radius: 0.5rem;
 }
@@ -84,7 +84,7 @@
   }
   ::selection {
     background: var(--lime);
-    color: #1d2016;
+    color: #06111f;
   }
 }
 
@@ -96,14 +96,18 @@
 
 @utility topo-dark {
   background-color: var(--olive);
-  background-image: url('/images/topo-dark.png');
+  background-image:
+    linear-gradient(180deg, rgb(7 19 34 / 0.84) 0%, rgb(7 19 34 / 0.9) 100%),
+    url('/images/topo-dark.png');
   background-size: cover;
   background-position: center;
 }
 
 @utility topo-light {
   background-color: var(--cream);
-  background-image: url('/images/topo-light.png');
+  background-image:
+    linear-gradient(180deg, rgb(248 250 252 / 0.86) 0%, rgb(241 245 249 / 0.92) 100%),
+    url('/images/topo-light.png');
   background-size: cover;
   background-position: center;
 }
@@ -118,17 +122,19 @@
 }
 
 @utility glass-olive {
-  background: linear-gradient(180deg, rgb(231 234 219 / 0.06), rgb(231 234 219 / 0.015));
-  backdrop-filter: blur(16px) saturate(130%);
-  -webkit-backdrop-filter: blur(16px) saturate(130%);
-  border: 1px solid rgb(231 234 219 / 0.14);
+  background: linear-gradient(180deg, rgb(13 29 50 / 0.82), rgb(9 21 38 / 0.72));
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgb(226 235 245 / 0.18);
+  box-shadow: 0 12px 32px -12px rgb(0 0 0 / 0.45);
 }
 
 @utility glass-cream {
-  background: rgb(255 255 255 / 0.45);
-  backdrop-filter: blur(16px) saturate(130%);
-  -webkit-backdrop-filter: blur(16px) saturate(130%);
-  border: 1px solid rgb(38 42 30 / 0.14);
+  background: rgb(255 255 255 / 0.84);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgb(7 19 34 / 0.16);
+  box-shadow: 0 12px 30px -12px rgb(7 19 34 / 0.14);
 }
 
 .reveal {
